@@ -1,0 +1,13 @@
+NUEVO NIVEL 3 - FLAPPY POLLITO
+
+1. Para jugar todo: abre project.godot e inicia con F5.
+2. En el nivel 2, toca la bandera del extremo derecho (x aproximadamente 2104).
+3. Se cargará nivel_3_flappy.tscn.
+4. En nivel 3: Espacio, W, flecha arriba o clic = aletear.
+5. Evita las columnas y el suelo; ganas puntos al pasar.
+6. Al chocar: pulsa Espacio, W o clic para reiniciar.
+7. ESC vuelve al menú principal.
+
+Para probar solo el nivel 3, ábrelo y pulsa F6.
+Si Godot muestra recursos sin importar, espera a que termine la importación.
+Se conservaron las escenas originales del nivel 1 y del nivel 2.

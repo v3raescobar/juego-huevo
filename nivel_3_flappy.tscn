@@ -1,0 +1,58 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://flappy_nivel_3.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://pollito_flappy_volador.png" id="2_sheet"]
+
+[sub_resource type="AtlasTexture" id="f1"]
+atlas = ExtResource("2_sheet")
+region = Rect2(0, 0, 444, 444)
+
+[sub_resource type="AtlasTexture" id="f2"]
+atlas = ExtResource("2_sheet")
+region = Rect2(444, 0, 443, 444)
+
+[sub_resource type="AtlasTexture" id="f3"]
+atlas = ExtResource("2_sheet")
+region = Rect2(887, 0, 444, 444)
+
+[sub_resource type="AtlasTexture" id="f4"]
+atlas = ExtResource("2_sheet")
+region = Rect2(1331, 0, 443, 444)
+
+[sub_resource type="AtlasTexture" id="f5"]
+atlas = ExtResource("2_sheet")
+region = Rect2(0, 444, 444, 443)
+
+[sub_resource type="AtlasTexture" id="f6"]
+atlas = ExtResource("2_sheet")
+region = Rect2(444, 444, 443, 443)
+
+[sub_resource type="AtlasTexture" id="f7"]
+atlas = ExtResource("2_sheet")
+region = Rect2(887, 444, 444, 443)
+
+[sub_resource type="AtlasTexture" id="f8"]
+atlas = ExtResource("2_sheet")
+region = Rect2(1331, 444, 443, 443)
+
+[sub_resource type="SpriteFrames" id="bird_frames"]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("f1")}, {"duration": 1.0, "texture": SubResource("f2")}, {"duration": 1.0, "texture": SubResource("f3")}, {"duration": 1.0, "texture": SubResource("f4")}, {"duration": 1.0, "texture": SubResource("f5")}, {"duration": 1.0, "texture": SubResource("f6")}, {"duration": 1.0, "texture": SubResource("f7")}, {"duration": 1.0, "texture": SubResource("f8")}],
+"loop": true,
+"name": &"volar",
+"speed": 10.0
+}]
+
+[node name="Nivel3Flappy" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(480, 270)
+
+[node name="Pollito" type="AnimatedSprite2D" parent="."]
+position = Vector2(252, 259)
+scale = Vector2(0.24, 0.24)
+sprite_frames = SubResource("bird_frames")
+animation = &"volar"
+autoplay = "volar"
+z_index = 3

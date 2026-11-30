@@ -1,0 +1,342 @@
+[gd_scene load_steps=69 format=3 uid="uid://bl0fbosmj2o2k"]
+
+[ext_resource type="Script" path="res://nivel_5_final.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://10so3ooxn5iw" path="res://serpiente_animaciones/energia_00.png" id="serp_energia_00"]
+[ext_resource type="Texture2D" uid="uid://cypqc7kt1lcty" path="res://serpiente_animaciones/energia_01.png" id="serp_energia_01"]
+[ext_resource type="Texture2D" uid="uid://nr7gx4nl4vod" path="res://serpiente_animaciones/energia_02.png" id="serp_energia_02"]
+[ext_resource type="Texture2D" uid="uid://c8k1a0r61bycv" path="res://serpiente_animaciones/energia_03.png" id="serp_energia_03"]
+[ext_resource type="Texture2D" uid="uid://dbr3woxad3soj" path="res://serpiente_animaciones/energia_05.png" id="serp_energia_05"]
+[ext_resource type="Texture2D" uid="uid://d2uajybu1wls5" path="res://serpiente_animaciones/energia_06.png" id="serp_energia_06"]
+[ext_resource type="Texture2D" uid="uid://d40qmf6esswj" path="res://serpiente_animaciones/energia_07.png" id="serp_energia_07"]
+[ext_resource type="Texture2D" uid="uid://djvtkwgtpqhyt" path="res://serpiente_animaciones/reposo_00.png" id="serp_reposo_00"]
+[ext_resource type="Texture2D" uid="uid://b81vvkpaswg7o" path="res://serpiente_animaciones/reposo_01.png" id="serp_reposo_01"]
+[ext_resource type="Texture2D" uid="uid://qte4vr8hisyk" path="res://serpiente_animaciones/reposo_02.png" id="serp_reposo_02"]
+[ext_resource type="Texture2D" uid="uid://d13g1d68istpw" path="res://serpiente_animaciones/reposo_03.png" id="serp_reposo_03"]
+[ext_resource type="Texture2D" uid="uid://bj2adedkf0gjq" path="res://serpiente_animaciones/reposo_04.png" id="serp_reposo_04"]
+[ext_resource type="Texture2D" uid="uid://diiu6ti6okul2" path="res://serpiente_animaciones/reposo_05.png" id="serp_reposo_05"]
+[ext_resource type="Texture2D" uid="uid://dm8wswrtiou15" path="res://serpiente_animaciones/reposo_06.png" id="serp_reposo_06"]
+[ext_resource type="Texture2D" uid="uid://bukck5u35tae4" path="res://serpiente_animaciones/reposo_07.png" id="serp_reposo_07"]
+[ext_resource type="Texture2D" uid="uid://dsk73ngfo21o4" path="res://gallo_animaciones/ataque_00.png" id="tex_ataque_00"]
+[ext_resource type="Texture2D" uid="uid://daw1lqq1sxw75" path="res://gallo_animaciones/ataque_01.png" id="tex_ataque_01"]
+[ext_resource type="Texture2D" uid="uid://bedet65fs328i" path="res://gallo_animaciones/ataque_02.png" id="tex_ataque_02"]
+[ext_resource type="Texture2D" uid="uid://gv31sqfbmdv5" path="res://gallo_animaciones/ataque_03.png" id="tex_ataque_03"]
+[ext_resource type="Texture2D" uid="uid://cuvxsk6pcmg4q" path="res://gallo_animaciones/ataque_04.png" id="tex_ataque_04"]
+[ext_resource type="Texture2D" uid="uid://cyofmcvbg0cvs" path="res://gallo_animaciones/ataque_05.png" id="tex_ataque_05"]
+[ext_resource type="Texture2D" uid="uid://3ukcq4xj0hvm" path="res://gallo_animaciones/ataque_06.png" id="tex_ataque_06"]
+[ext_resource type="Texture2D" uid="uid://dv0khplrglj7f" path="res://gallo_animaciones/ataque_07.png" id="tex_ataque_07"]
+[ext_resource type="Texture2D" uid="uid://b0bryqf5g46cc" path="res://gallo_animaciones/ataque_08.png" id="tex_ataque_08"]
+[ext_resource type="Texture2D" uid="uid://yt7t6owf4cba" path="res://gallo_animaciones/ataque_09.png" id="tex_ataque_09"]
+[ext_resource type="Texture2D" uid="uid://ck00mubqiji28" path="res://gallo_animaciones/aterrizar_00.png" id="tex_aterrizar_00"]
+[ext_resource type="Texture2D" uid="uid://cv0qu6fb3w3yr" path="res://gallo_animaciones/aterrizar_01.png" id="tex_aterrizar_01"]
+[ext_resource type="Texture2D" uid="uid://dndjd3fmelobd" path="res://gallo_animaciones/aterrizar_02.png" id="tex_aterrizar_02"]
+[ext_resource type="Texture2D" uid="uid://bsjletlcngj02" path="res://gallo_animaciones/aterrizar_03.png" id="tex_aterrizar_03"]
+[ext_resource type="Texture2D" uid="uid://baxen1wr18o17" path="res://gallo_animaciones/correr_00.png" id="tex_correr_00"]
+[ext_resource type="Texture2D" uid="uid://fy0yxsbnjtka" path="res://gallo_animaciones/correr_01.png" id="tex_correr_01"]
+[ext_resource type="Texture2D" uid="uid://bdil8bk6abfxo" path="res://gallo_animaciones/correr_02.png" id="tex_correr_02"]
+[ext_resource type="Texture2D" uid="uid://b2iuiolenu2p2" path="res://gallo_animaciones/correr_03.png" id="tex_correr_03"]
+[ext_resource type="Texture2D" uid="uid://b762ldgqrvq81" path="res://gallo_animaciones/correr_04.png" id="tex_correr_04"]
+[ext_resource type="Texture2D" uid="uid://cg5qnunecff1d" path="res://gallo_animaciones/correr_05.png" id="tex_correr_05"]
+[ext_resource type="Texture2D" uid="uid://bf3bidferdm2e" path="res://gallo_animaciones/correr_06.png" id="tex_correr_06"]
+[ext_resource type="Texture2D" uid="uid://dfwbe266x2gjx" path="res://gallo_animaciones/correr_07.png" id="tex_correr_07"]
+[ext_resource type="Texture2D" uid="uid://bvgtc3miu0y15" path="res://gallo_animaciones/dano_00.png" id="tex_dano_00"]
+[ext_resource type="Texture2D" uid="uid://ci0rymvcnyp08" path="res://gallo_animaciones/dano_01.png" id="tex_dano_01"]
+[ext_resource type="Texture2D" uid="uid://dp11wg1064wuf" path="res://gallo_animaciones/dano_02.png" id="tex_dano_02"]
+[ext_resource type="Texture2D" uid="uid://dnpgj676rqwvw" path="res://gallo_animaciones/dano_03.png" id="tex_dano_03"]
+[ext_resource type="Texture2D" uid="uid://bc4w6eviil0" path="res://gallo_animaciones/dash_00.png" id="tex_dash_00"]
+[ext_resource type="Texture2D" uid="uid://bwkforfbb0wqo" path="res://gallo_animaciones/dash_01.png" id="tex_dash_01"]
+[ext_resource type="Texture2D" uid="uid://by5a4047uq766" path="res://gallo_animaciones/dash_02.png" id="tex_dash_02"]
+[ext_resource type="Texture2D" uid="uid://cqmw5ptedx0t5" path="res://gallo_animaciones/dash_03.png" id="tex_dash_03"]
+[ext_resource type="Texture2D" uid="uid://vwbxsurjej0a" path="res://gallo_animaciones/dash_04.png" id="tex_dash_04"]
+[ext_resource type="Texture2D" uid="uid://3kaej312ud4y" path="res://gallo_animaciones/dash_05.png" id="tex_dash_05"]
+[ext_resource type="Texture2D" uid="uid://b2dhlutqaurf" path="res://gallo_animaciones/defensa_escudo_00.png" id="tex_defensa_escudo_00"]
+[ext_resource type="Texture2D" uid="uid://cox8aablm4ntc" path="res://gallo_animaciones/defensa_escudo_01.png" id="tex_defensa_escudo_01"]
+[ext_resource type="Texture2D" uid="uid://bfv7eqpsrf3uj" path="res://gallo_animaciones/defensa_escudo_02.png" id="tex_defensa_escudo_02"]
+[ext_resource type="Texture2D" uid="uid://5kwl0u2rd5fi" path="res://gallo_animaciones/defensa_escudo_03.png" id="tex_defensa_escudo_03"]
+[ext_resource type="Texture2D" uid="uid://ckti6m10m38fc" path="res://gallo_animaciones/quieto_00.png" id="tex_quieto_00"]
+[ext_resource type="Texture2D" uid="uid://b4gglqjhq3p76" path="res://gallo_animaciones/quieto_01.png" id="tex_quieto_01"]
+[ext_resource type="Texture2D" uid="uid://cuxqobmf6lmvi" path="res://gallo_animaciones/quieto_02.png" id="tex_quieto_02"]
+[ext_resource type="Texture2D" uid="uid://crlh7cmnwqf6x" path="res://gallo_animaciones/quieto_03.png" id="tex_quieto_03"]
+[ext_resource type="Texture2D" uid="uid://b8vy2hpoukb8n" path="res://gallo_animaciones/quieto_04.png" id="tex_quieto_04"]
+[ext_resource type="Texture2D" uid="uid://bpxijsjh7b0k1" path="res://gallo_animaciones/quieto_05.png" id="tex_quieto_05"]
+[ext_resource type="Texture2D" uid="uid://b6jya0l57cfda" path="res://gallo_animaciones/saltar_00.png" id="tex_saltar_00"]
+[ext_resource type="Texture2D" uid="uid://p6ho1krc135l" path="res://gallo_animaciones/saltar_01.png" id="tex_saltar_01"]
+[ext_resource type="Texture2D" uid="uid://dpf7pqf8ckcvm" path="res://gallo_animaciones/saltar_02.png" id="tex_saltar_02"]
+[ext_resource type="Texture2D" uid="uid://bat5pa4d6iqd1" path="res://gallo_animaciones/saltar_03.png" id="tex_saltar_03"]
+[ext_resource type="Texture2D" uid="uid://cik48vflobbu1" path="res://gallo_animaciones/saltar_04.png" id="tex_saltar_04"]
+[ext_resource type="Texture2D" uid="uid://54vbna77tm80" path="res://gallo_animaciones/saltar_05.png" id="tex_saltar_05"]
+[ext_resource type="Texture2D" uid="uid://5bckmnh805g0" path="res://gallo_animaciones/saltar_06.png" id="tex_saltar_06"]
+[ext_resource type="Texture2D" uid="uid://c5q5lcrkb7mcx" path="res://gallo_animaciones/saltar_07.png" id="tex_saltar_07"]
+
+[sub_resource type="SpriteFrames" id="bird_frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_04")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_ataque_09")
+}],
+"loop": false,
+"name": &"ataque",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("tex_aterrizar_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_aterrizar_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_aterrizar_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_aterrizar_03")
+}],
+"loop": false,
+"name": &"aterrizar",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("tex_correr_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_correr_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_correr_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_correr_03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_correr_04")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_correr_05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_correr_06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_correr_07")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("tex_dano_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_dano_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_dano_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_dano_03")
+}],
+"loop": false,
+"name": &"dano",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("tex_dash_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_dash_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_dash_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_dash_03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_dash_04")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_dash_05")
+}],
+"loop": false,
+"name": &"dash",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("tex_defensa_escudo_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_defensa_escudo_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_defensa_escudo_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_defensa_escudo_03")
+}],
+"loop": true,
+"name": &"defensa",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("tex_quieto_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_quieto_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_quieto_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_quieto_03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_quieto_04")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_quieto_05")
+}],
+"loop": true,
+"name": &"quieto",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("tex_saltar_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_saltar_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_saltar_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_saltar_03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_saltar_04")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_saltar_05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_saltar_06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("tex_saltar_07")
+}],
+"loop": false,
+"name": &"saltar",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="serpiente_frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("serp_energia_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_energia_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_energia_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_energia_03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_energia_05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_energia_06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_energia_07")
+}],
+"loop": false,
+"name": &"energia",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("serp_reposo_00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_reposo_01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_reposo_02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_reposo_03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_reposo_04")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_reposo_05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_reposo_06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("serp_reposo_07")
+}],
+"loop": true,
+"name": &"reposo",
+"speed": 7.0
+}]
+
+[node name="Nivel5Final" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(480, 270)
+
+[node name="Pollito" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(179.98, 345.76)
+scale = Vector2(0.777585, 0.733276)
+sprite_frames = SubResource("bird_frames")
+animation = &"saltar"
+autoplay = "quieto"
+
+[node name="SerpienteJefe" type="AnimatedSprite2D" parent="."]
+z_index = 4
+position = Vector2(1610, 332)
+scale = Vector2(0.72, 0.72)
+sprite_frames = SubResource("serpiente_frames")
+animation = &"reposo"
+autoplay = "reposo"
+frame_progress = 0.98146

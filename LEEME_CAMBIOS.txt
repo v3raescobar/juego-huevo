@@ -1,0 +1,15 @@
+JUEGO HUEVO - REVISION DE SLIMES Y ANIMACIONES
+
+- Nivel 1 (node_2d.tscn): tres slimes visibles, el primero cerca del comienzo.
+- Slime1: plataforma inferior junto al huevo inicial.
+- Slime2 y Slime3: plataformas superiores durante el ascenso.
+- Slimes: patrulla acotada + raycast frontal para girar antes del borde.
+- Pollito: tres nuevas hojas PNG con cada frame EXACTAMENTE 512x448 px.
+- Animaciones correr/saltar: tamaño del personaje regularizado por silueta.
+- Dash: la escala se calcula respecto al color del cuerpo, separada de la estela.
+- No se eliminó la animación de daño/agrietado ni la transición de meta.
+
+Archivos añadidos: pollito_ataque_uniforme.png, pollito_correr_uniforme.png, pollito_saltar_uniforme.png.
+
+INSTRUCCIONES: descomprime, abre project.godot y prueba con F5.
+No se ha ejecutado el proyecto con el motor Godot en esta máquina.

@@ -1,0 +1,19 @@
+JUEGO HUEVO - CORRECCION DE SLIMES
+
+Primer nivel: node_2d.tscn
+Los enemigos estan en Node2D > Enemigos > Slime1, Slime2, Slime3.
+Slime1: terreno inicial (cerca del huevo), mundo (273, -261).
+Slime2: plataforma superior derecha, mundo (705, -853).
+Slime3: plataforma superior izquierda, mundo (206, -1455).
+
+Los 3 slimes usan una patrulla horizontal sobre altura fija; no tienen gravedad,
+por lo que no se caeran aunque haya un pequeno hueco entre colisiones.
+La zona DamageArea les permite danar el huevo, y take_damage() permite
+eliminarlos con el Slash.
+
+Abrir project.godot desde el Administrador de proyectos de Godot.
+No reemplazar los archivos del proyecto original sin hacer respaldo.
+Probar el primer nivel con F6 y caminar a la derecha para ver Slime1.
+
+Nota: modificaciones realizadas sobre escenas y scripts; no verificadas
+mediante ejecucion del motor Godot en este entorno.

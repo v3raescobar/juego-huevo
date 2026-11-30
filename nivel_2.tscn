@@ -1,0 +1,156 @@
+[gd_scene load_steps=11 format=3 uid="uid://didt284xed4pb"]
+
+[ext_resource type="Texture2D" uid="uid://c4o5rmfniiqjt" path="res://Plataformas C#U251c#U2502smicas de Pixel Art.png" id="1_ehu1j"]
+[ext_resource type="PackedScene" uid="uid://jsrrf1jmyyea" path="res://personaje 2.tscn" id="2_fr0m5"]
+[ext_resource type="Script" path="res://meta_nivel2.gd" id="3_goal"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4p5c3"]
+size = Vector2(108.938, 13)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_brcv8"]
+size = Vector2(117.5, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_75q3i"]
+size = Vector2(58.5, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3j4ex"]
+size = Vector2(75, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lorep"]
+size = Vector2(155, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r5yqj"]
+size = Vector2(86, 20)
+
+[sub_resource type="RectangleShape2D" id="flag_goal_collision"]
+size = Vector2(90, 110)
+
+[node name="nivel2" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D"]
+position = Vector2(20, -354)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D"]
+position = Vector2(52, 29)
+shape = SubResource("RectangleShape2D_4p5c3")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Node2D"]
+position = Vector2(-13, 38)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D2"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D2"]
+position = Vector2(249.75, -347)
+shape = SubResource("RectangleShape2D_brcv8")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Node2D"]
+position = Vector2(-38, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D3"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D3"]
+position = Vector2(442.75, -210)
+shape = SubResource("RectangleShape2D_75q3i")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="Node2D"]
+position = Vector2(41, 39)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D4"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D4"]
+position = Vector2(451, -298)
+shape = SubResource("RectangleShape2D_3j4ex")
+
+[node name="PlataformasCósmicasDePixelArt" type="Sprite2D" parent="Node2D"]
+position = Vector2(1087, -364)
+texture = ExtResource("1_ehu1j")
+
+[node name="StaticBody2D6" type="StaticBody2D" parent="Node2D"]
+position = Vector2(20, -354)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D6"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D6"]
+position = Vector2(1130, -11)
+shape = SubResource("RectangleShape2D_4p5c3")
+
+[node name="StaticBody2D7" type="StaticBody2D" parent="Node2D"]
+position = Vector2(20, -354)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D7"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D7"]
+position = Vector2(1245.94, 48)
+shape = SubResource("RectangleShape2D_4p5c3")
+
+[node name="StaticBody2D8" type="StaticBody2D" parent="Node2D"]
+position = Vector2(20, -354)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D8"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D8"]
+position = Vector2(867, -35)
+shape = SubResource("RectangleShape2D_4p5c3")
+
+[node name="StaticBody2D9" type="StaticBody2D" parent="Node2D"]
+position = Vector2(20, -354)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D9"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D9"]
+position = Vector2(1490.47, 84)
+shape = SubResource("RectangleShape2D_4p5c3")
+
+[node name="StaticBody2D11" type="StaticBody2D" parent="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D11"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D11"]
+position = Vector2(2086.5, -320)
+shape = SubResource("RectangleShape2D_lorep")
+
+[node name="StaticBody2D12" type="StaticBody2D" parent="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/StaticBody2D12"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/StaticBody2D12"]
+position = Vector2(1776, -287)
+shape = SubResource("RectangleShape2D_r5yqj")
+
+[node name="Node2D_StaticBody2D5#Sprite2D2" type="Sprite2D" parent="."]
+
+[node name="Node2D_StaticBody2D5#CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(629, -324)
+shape = SubResource("RectangleShape2D_4p5c3")
+
+[node name="Node2D_StaticBody2D10#Sprite2D2" type="Sprite2D" parent="."]
+
+[node name="Node2D_StaticBody2D10#CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(249.75, -347)
+shape = SubResource("RectangleShape2D_brcv8")
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("2_fr0m5")]
+position = Vector2(72, -352)
+scale = Vector2(0.28, 0.28)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D"]
+position = Vector2(739.286, -46.4286)
+zoom = Vector2(1.5, 1.5)
+limit_left = 0
+limit_top = -727
+limit_right = 2178
+limit_bottom = 0
+
+[node name="MetaBandera" type="Area2D" parent="."]
+position = Vector2(2104, -373)
+collision_layer = 0
+script = ExtResource("3_goal")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MetaBandera"]
+shape = SubResource("flag_goal_collision")

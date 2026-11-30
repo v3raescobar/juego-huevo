@@ -1,0 +1,22 @@
+JUEGO HUEVO — NIVEL 3 Y NIVEL 4
+
+NIVEL 3: res://nivel_3_flappy.tscn
+- Supera las primeras 14 parejas de columnas.
+- La columna número 15 es DORADA.
+- Al llegar a ella, el pollito aterriza sobre la parte inferior dorada.
+- El pollito se queda de pie unos segundos; luego carga nivel_4_lanzamiento.tscn.
+- Controles: ESPACIO, W, flecha arriba o clic para aletear.
+
+NIVEL 4: res://nivel_4_lanzamiento.tscn
+- Pollito morado con un nuevo diseño para lanzamiento, dibujado en pollito_angry_sheet.png.
+- El objetivo es recorrer hasta x=5000 (4850 m recorridos) sin atacar enemigos.
+- Haz clic cerca del pollito, arrastra hacia atras y suelta para lanzarlo.
+- Como alternativa, pulsa ESPACIO para un lanzamiento automatico.
+- Cuando toque el suelo puedes volver a lanzar desde donde haya aterrizado.
+- R = reiniciar; ESC = volver al menu.
+- Los hitos del camino se marcan cada 500 m.
+
+IMPORTANTE: El archivo ZIP incluye todos los niveles anteriores.
+Se editaron flappy_nivel_3.gd y se añadieron nivel_4_lanzamiento.tscn,
+nivel_4_lanzamiento.gd y pollito_angry_sheet.png.
+Estos cambios se revisaron en archivos pero no se ejecutaron dentro de Godot.

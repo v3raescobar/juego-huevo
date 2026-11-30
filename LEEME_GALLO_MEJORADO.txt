@@ -1,0 +1,11 @@
+GALLO MORADO - ANIMACIONES REHECHAS
+
+Se reemplazaron los fotogramas originales que tenían texto, bordes y restos de la lámina.
+Todos los PNG son transparentes y tienen exactamente 256x192 píxeles.
+Los cuadros se han extraído de la misma cuadrícula y escalado con el mismo factor para mantener la talla del gallo y su apoyo visual consistentes.
+
+Animaciones: quieto (6), correr (8), saltar (8), ataque (10), dash (6), aterrizar (4), dano (4).
+Nivel modificado: nivel_5_final.tscn. Script: nivel_5_final.gd.
+
+El Slash conserva su mecánica original: tecla Espacio, impulso con el pico hacia adelante y daño al jefe.
+Este proyecto requiere prueba en Godot 4.2.2 para confirmar el resultado en movimiento.

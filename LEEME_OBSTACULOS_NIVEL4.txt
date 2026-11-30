@@ -1,0 +1,19 @@
+NIVEL 4 - GRAN LANZAMIENTO CON OBSTACULOS
+
+Se añadieron 6 puertas de roca morada en el recorrido hasta la meta.
+Cada puerta tiene dos columnas: una superior y otra inferior, con un hueco intermedio.
+El pollito debe pasar por el hueco, ajustando el angulo y la fuerza de la resortera.
+
+CONTROLES
+- Arrastra el pollito hacia atras y suelta para apuntar y lanzarlo.
+- Espacio: lanzamiento rapido predeterminado (no siempre pasa las barreras).
+- R: reinicia el nivel.
+- Esc: vuelve al menu.
+
+Si chocas contra las columnas, vuelves a la ultima posicion segura desde donde lanzaste.
+El nivel indica cuantas puertas has superado. Los obstaculos no son enemigos.
+
+Archivos modificados: nivel_4_lanzamiento.gd
+Escena de prueba: nivel_4_lanzamiento.tscn (F6).
+
+NOTA: el proyecto necesita prueba en Godot 4.2.2 para confirmar el equilibrio de dificultad.

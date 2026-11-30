@@ -1,0 +1,10 @@
+JUEGO HUEVO - META DE FLAPPY 15 PUNTOS
+
+Nivel 2: la bandera (MetaBandera) reproduce una secuencia de salto al vacío antes de cambiar a nivel_3_flappy.tscn.
+Nivel 3: el pollito entra cayendo desde lo alto y comienza a aletear; luego espera Espacio, W, Flecha arriba o clic para iniciar la partida.
+Tras superar 15 parejas de obstáculos: victoria, no aparecen más columnas, el pollito flota en el centro y se muestra META ALCANZADA.
+Espacio/W/clic después de ganar o perder: reinicia el nivel. ESC: menú.
+
+Archivos modificados: meta_nivel2.gd, flappy_nivel_3.gd.
+
+IMPORTANTE: verifique el funcionamiento en Godot 4.2.2. Los cambios fueron revisados a nivel de archivos, no probados con el motor aquí.

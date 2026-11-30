@@ -1,0 +1,288 @@
+[gd_scene load_steps=42 format=3 uid="uid://jsrrf1jmyyea"]
+
+[ext_resource type="Script" path="res://pollito.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://bgvs5cgdar1nv" path="res://pollito_ataque_uniforme.png" id="2_sheet"]
+[ext_resource type="Texture2D" uid="uid://8ejb7hq5gxkb" path="res://pollito_correr_uniforme.png" id="3_sheet"]
+[ext_resource type="Texture2D" uid="uid://cyrxj8fjs7lga" path="res://pollito_saltar_uniforme.png" id="4_sheet"]
+
+[sub_resource type="AtlasTexture" id="tex_ataque_0"]
+atlas = ExtResource("2_sheet")
+region = Rect2(0, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_1"]
+atlas = ExtResource("2_sheet")
+region = Rect2(512, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_2"]
+atlas = ExtResource("2_sheet")
+region = Rect2(1024, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_3"]
+atlas = ExtResource("2_sheet")
+region = Rect2(1536, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_4"]
+atlas = ExtResource("2_sheet")
+region = Rect2(2048, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_5"]
+atlas = ExtResource("2_sheet")
+region = Rect2(0, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_6"]
+atlas = ExtResource("2_sheet")
+region = Rect2(512, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_7"]
+atlas = ExtResource("2_sheet")
+region = Rect2(1024, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_8"]
+atlas = ExtResource("2_sheet")
+region = Rect2(1536, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_9"]
+atlas = ExtResource("2_sheet")
+region = Rect2(2048, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_10"]
+atlas = ExtResource("2_sheet")
+region = Rect2(0, 896, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_11"]
+atlas = ExtResource("2_sheet")
+region = Rect2(512, 896, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_12"]
+atlas = ExtResource("2_sheet")
+region = Rect2(1024, 896, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_13"]
+atlas = ExtResource("2_sheet")
+region = Rect2(1536, 896, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_ataque_14"]
+atlas = ExtResource("2_sheet")
+region = Rect2(2048, 896, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_0"]
+atlas = ExtResource("3_sheet")
+region = Rect2(0, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_1"]
+atlas = ExtResource("3_sheet")
+region = Rect2(512, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_2"]
+atlas = ExtResource("3_sheet")
+region = Rect2(1024, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_3"]
+atlas = ExtResource("3_sheet")
+region = Rect2(1536, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_4"]
+atlas = ExtResource("3_sheet")
+region = Rect2(2048, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_5"]
+atlas = ExtResource("3_sheet")
+region = Rect2(0, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_6"]
+atlas = ExtResource("3_sheet")
+region = Rect2(512, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_7"]
+atlas = ExtResource("3_sheet")
+region = Rect2(1024, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_8"]
+atlas = ExtResource("3_sheet")
+region = Rect2(1536, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_correr_9"]
+atlas = ExtResource("3_sheet")
+region = Rect2(2048, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_0"]
+atlas = ExtResource("4_sheet")
+region = Rect2(0, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_1"]
+atlas = ExtResource("4_sheet")
+region = Rect2(512, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_2"]
+atlas = ExtResource("4_sheet")
+region = Rect2(1024, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_3"]
+atlas = ExtResource("4_sheet")
+region = Rect2(1536, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_4"]
+atlas = ExtResource("4_sheet")
+region = Rect2(2048, 0, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_5"]
+atlas = ExtResource("4_sheet")
+region = Rect2(0, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_6"]
+atlas = ExtResource("4_sheet")
+region = Rect2(512, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_7"]
+atlas = ExtResource("4_sheet")
+region = Rect2(1024, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_8"]
+atlas = ExtResource("4_sheet")
+region = Rect2(1536, 448, 512, 448)
+
+[sub_resource type="AtlasTexture" id="tex_saltar_9"]
+atlas = ExtResource("4_sheet")
+region = Rect2(2048, 448, 512, 448)
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("tex_ataque_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_8")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_9")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_10")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_11")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_12")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_13")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_ataque_14")
+}],
+"loop": false,
+"name": &"ataque",
+"speed": 22.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("tex_correr_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_correr_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_correr_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_correr_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_correr_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_correr_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_correr_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_correr_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_correr_8")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_correr_9")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("tex_saltar_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_saltar_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_saltar_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_saltar_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_saltar_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_saltar_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_saltar_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_saltar_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_saltar_8")
+}, {
+"duration": 1.0,
+"texture": SubResource("tex_saltar_9")
+}],
+"loop": true,
+"name": &"saltar",
+"speed": 12.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="cuerpo"]
+radius = 47.0
+height = 112.0
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_script")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sprite2D"]
+position = Vector2(-35.2, 0)
+scale = Vector2(0.55, 0.55)
+sprite_frames = SubResource("frames")
+animation = &"correr"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 26)
+shape = SubResource("cuerpo")

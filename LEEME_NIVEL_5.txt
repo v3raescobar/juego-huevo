@@ -1,0 +1,17 @@
+NIVEL 5 - REINO DEL HUEVO DORADO
+
+Abre nivel_5_final.tscn y presiona F6 para probarlo directamente.
+
+A/D o flechas: moverse
+W o flecha arriba: saltar
+ESPACIO: impulso Dash para golpear al jefe (3 impactos)
+R: reiniciar
+ESC: volver al menu principal
+
+Salta por los huecos, usa las plataformas elevadas y acercate al castillo.
+El jefe dorado dispara proyectiles morados; usa el Dash para golpearlo tres veces.
+Al derrotarlo aparecen el pollito dorado y los creditos del final.
+
+Desde el nivel 4, al completar la distancia, el nivel 5 inicia automaticamente.
+
+Esta version se creo editando archivos; pruebe el juego en Godot 4.2.2.

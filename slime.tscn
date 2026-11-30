@@ -1,0 +1,93 @@
+[gd_scene load_steps=14 format=3 uid="uid://chxtlio5bbc2s"]
+
+[ext_resource type="Texture2D" uid="uid://b15jy6nlw3cs7" path="res://slime_morado_sheet.png" id="1_tex"]
+[ext_resource type="Script" path="res://slime.gd" id="2_script"]
+
+[sub_resource type="AtlasTexture" id="f1"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="f2"]
+atlas = ExtResource("1_tex")
+region = Rect2(256, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="f3"]
+atlas = ExtResource("1_tex")
+region = Rect2(512, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="f4"]
+atlas = ExtResource("1_tex")
+region = Rect2(768, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="f5"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 256, 256, 256)
+
+[sub_resource type="AtlasTexture" id="f6"]
+atlas = ExtResource("1_tex")
+region = Rect2(256, 256, 256, 256)
+
+[sub_resource type="AtlasTexture" id="f7"]
+atlas = ExtResource("1_tex")
+region = Rect2(512, 256, 256, 256)
+
+[sub_resource type="AtlasTexture" id="f8"]
+atlas = ExtResource("1_tex")
+region = Rect2(768, 256, 256, 256)
+
+[sub_resource type="SpriteFrames" id="slime_frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("f1")
+}, {
+"duration": 1.0,
+"texture": SubResource("f2")
+}, {
+"duration": 1.0,
+"texture": SubResource("f3")
+}, {
+"duration": 1.0,
+"texture": SubResource("f4")
+}, {
+"duration": 1.0,
+"texture": SubResource("f5")
+}, {
+"duration": 1.0,
+"texture": SubResource("f6")
+}, {
+"duration": 1.0,
+"texture": SubResource("f7")
+}, {
+"duration": 1.0,
+"texture": SubResource("f8")
+}],
+"loop": true,
+"name": &"mover",
+"speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="body_shape"]
+radius = 65.0
+height = 130.0
+
+[sub_resource type="RectangleShape2D" id="damage_shape"]
+size = Vector2(165, 105)
+
+[node name="slime" type="CharacterBody2D"]
+script = ExtResource("2_script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -10)
+sprite_frames = SubResource("slime_frames")
+animation = &"mover"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 12)
+shape = SubResource("body_shape")
+
+[node name="DamageArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DamageArea"]
+position = Vector2(0, 10)
+shape = SubResource("damage_shape")

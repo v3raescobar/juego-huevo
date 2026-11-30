@@ -1,0 +1,48 @@
+[gd_scene load_steps=3 format=3 uid="uid://b1anc0qsuhypx"]
+
+[ext_resource type="Script" path="res://menu_principal_tscn.gd" id="1_3dgs8"]
+[ext_resource type="Texture2D" uid="uid://dtf4wrdi0gas2" path="res://fondo_huevos.png" id="2_5agcc"]
+
+[node name="menu_principal_tscn" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3dgs8")
+
+[node name="fondo" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_5agcc")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="titulo" type="Label" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="botones" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 417.0
+offset_top = 180.0
+offset_right = 692.0
+offset_bottom = 451.0
+
+[node name="botonJugar" type="Button" parent="botones"]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "jugar"
+
+[node name="botonSalir" type="Button" parent="botones"]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "salir"

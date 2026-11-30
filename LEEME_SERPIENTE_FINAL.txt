@@ -1,0 +1,12 @@
+JEFE FINAL: SERPIENTE ALADA DE CASCARÓN
+
+Escena: nivel_5_final.tscn
+Animaciones del jefe a 12 FPS: reposo, cola y energia.
+Ataques: latigazo cercano con advertencia visual y tres esferas moradas a distancia.
+El gallo queda inmune durante el Dash y 1.25 segundos después de acertar un Slash.
+Tres golpes acertados derrotan al jefe; se conserva la victoria.
+
+Para editar el jefe visualmente, selecciona SerpienteJefe en la escena del nivel 5.
+Sprites en res://serpiente_animaciones/ (PNG transparentes de 320x320).
+
+NOTA: no se pudo ejecutar el motor Godot en este entorno. Probar en Godot 4.2.2.
